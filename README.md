@@ -30,6 +30,18 @@ The interesting part is the [tool description](human_mcp.py#L11-L24). It teaches
 
 ## Try it in Codex
 
+<details>
+<summary><strong>Let an agent set it up and test one request</strong></summary>
+
+```text
+Connect https://github.com/HomuraTokido/human-mcp to this Codex environment. Check Python 3, the Codex CLI and existing MCP entries.
+Reuse an existing checkout or clone into the current directory. Follow the README for this OS. Register human with the absolute path to human_mcp.py and --stdio. Preserve other entries. Stop if another service already owns that name.
+Verify with codex mcp get human. If the tool is unavailable in this session, leave the next instruction for a fresh session.
+Call request_human_action once. Ask me to click Accept to test the interaction, set timeout_seconds to 15 and report the returned status. Do not operate other windows or retry.
+```
+
+</details>
+
 One Python file, standard library only. No account, database, separate desktop window or background service. The server speaks stdio and uses the client's [MCP form elicitation](https://modelcontextprotocol.io/specification/2025-11-25/client/elicitation) UI. You'll need Python 3 and a Codex installation that allows elicitation.
 
 Clone once, or download just [human_mcp.py](https://raw.githubusercontent.com/HomuraTokido/human-mcp/main/human_mcp.py). From the directory containing the file, register it in the same environment where Codex runs.

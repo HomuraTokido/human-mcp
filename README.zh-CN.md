@@ -30,6 +30,18 @@
 
 ## 在 Codex 里试一下
 
+<details>
+<summary><strong>让 agent 接入并试一次</strong></summary>
+
+```text
+请把 https://github.com/HomuraTokido/human-mcp 接入当前 Codex 环境。先检查 Python 3、Codex CLI 和已有 MCP 配置。
+复用已有副本，否则 clone 到当前目录。按 README.zh-CN.md 为当前系统注册 human，使用 human_mcp.py 的绝对路径和 --stdio。保留其他 MCP 配置，遇到同名的其他服务先停下说明。
+用 codex mcp get human 核对注册。若当前会话尚未加载工具，请把下面的测试指令留给新会话。
+只调用一次 request_human_action，问我是否愿意点「接受」来测试，timeout_seconds 设为 15。报告实际返回的状态。不要操作其他窗口或自动重试。
+```
+
+</details>
+
 整个 server 只有一个 Python 文件，仅用标准库。无需额外账户、数据库、独立弹窗或后台服务。它通过 stdio 通信，用客户端原生的 [MCP form elicitation](https://modelcontextprotocol.io/specification/2025-11-25/client/elicitation) 界面向你提问。需要 Python 3 和允许使用 elicitation 的 Codex。
 
 可以 clone 仓库，也可以只下载 [human_mcp.py](https://raw.githubusercontent.com/HomuraTokido/human-mcp/main/human_mcp.py)。如果只下载了单文件，在文件所在目录执行最后一行即可。Windows 和 WSL 的 Codex 配置各自独立，在哪边使用就在哪边注册。
